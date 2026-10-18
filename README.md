@@ -1,57 +1,135 @@
-<p align="center">
+ <p align="center">
   <a href="https://github.com/M-Abdullah-lab">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=986&text=Hello!%20I'm%20Muhammad%20Abdullah" alt="Hello! I&#39;m Muhammad Abdullah" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=48&height=100&width=986&text=Muhammad%20Abdullah&desc=Software%20Engineer%20%7C%20Security%20Researcher&descSize=18&descAlignY=75" alt="Muhammad Abdullah — Software Engineer and Security Researcher" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=900&height=44&lines=I%20am%20learning%20bug%20bounty.;My%20goal%20is%20to%20earn%20at%20least%20%24500%20this%20year%20from%20bug%20bounty." alt="Typing headlines" />
+  <a href="https://github.com/M-Abdullah-lab">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1500&color=2EA043&center=true&vCenter=true&width=700&height=35&lines=Learning+Web+Application+Security;Practicing+Bug+Bounty+Hunting;Solving+CTFs+and+Security+Labs;Building+Skills+Through+Consistent+Practice" alt="Typing animation" />
+  </a>
 </p>
-
-### 🚀 About Me
-
-Software Engineering student from Pakistan with a strong interest in cybersecurity, bug bounty hunting, and Linux. I enjoy learning by building, solving security labs, and exploring modern development environments. My current focus is becoming a skilled web application security researcher while continuously improving my software engineering knowledge.
-
-🌱 &nbsp;I'm currently learning **Web Application Penetration Testing.**  
-🔭 &nbsp;I'm currently working on **Bug bounty hunting and Vulnerability Disclosure Programs (VDPs).**  
-👯 &nbsp;I'm looking to collaborate on **CTF and security research projects.**  
-🤔 &nbsp;I'm looking for help with **Advanced web exploitation techniques.**  
-💬 &nbsp;Ask me about **Web security fundamentals.**  
-😄 &nbsp;Pronouns: **He/Him**  
-⚡ &nbsp;Fun fact: **I enjoy customizing my Linux environment almost as much as finding security vulnerabilities.**
-
-### 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
-</p>
-
-### 🔗 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/muhammad-abdullah-lab/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mabdullah.sec@protonmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-### 💭 Dev Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+  <a href="https://github.com/M-Abdullah-lab">
+    <img src="https://img.shields.io/badge/Focus-Bug%20Bounty-2ea043?style=flat-square" alt="Focus: Bug Bounty" />
+  </a>
+  <a href="https://portswigger.net/web-security">
+    <img src="https://img.shields.io/badge/Learning-Web%20Security-blue?style=flat-square" alt="Learning: Web Security" />
+  </a>
+  <a href="https://tryhackme.com">
+    <img src="https://img.shields.io/badge/Practice-CTFs%20%26%20Labs-red?style=flat-square" alt="Practice: CTFs and Labs" />
+  </a>
 </p>
 
 ---
-<p align="center"><i>⭐️ From <a href="https://github.com/M-Abdullah-lab">M-Abdullah-lab</a></i></p>
+
+## About Me
+
+I'm a Software Engineering student from Pakistan focused on web application security, vulnerability research, and offensive security.
+
+Over the past two years, I've been building my cybersecurity skills through hands-on labs, practical exercises, and internships. I'm interested in understanding how applications break, why vulnerabilities exist, and how to discover and report them responsibly.
+
+My priorities:
+
+- **Primary:** Become a skilled bug bounty hunter and identify valid, impactful vulnerabilities.
+- **Secondary:** Improve my CTF skills through consistent practice and challenging machines.
+- **Long-term:** Build strong foundations in application security, programming, and security research.
+
+### Current Focus
+
+- Learning advanced web application penetration testing.
+- Practicing authorized bug bounty programs and Vulnerability Disclosure Programs (VDPs).
+- Working through PortSwigger Web Security Academy labs.
+- Solving TryHackMe and Hack The Box challenges.
+- Improving my methodology for reconnaissance, testing, exploitation, and vulnerability reporting.
+
+### 2026 Goal
+
+> Earn my first **$500 from bug bounty hunting** by focusing on consistent practice, deeper technical understanding, and high-quality vulnerability reports.
+
+I measure progress by the skills I build, the labs I solve, and the quality of my research—not just the number of tools I use.
+
+---
+
+## Technical Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,bash,js,html,css,java,cpp,cs,mysql,git,github,linux,vscode&perline=7" alt="Programming languages and tools" />
+</p>
+
+### Security Tools & Learning Platforms
+
+<p align="left">
+  <a href="https://portswigger.net/burp">
+    <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  </a>
+  <a href="https://nmap.org/">
+    <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=linux&logoColor=white" alt="Nmap" />
+  </a>
+  <a href="https://www.kali.org/">
+    <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  </a>
+  <a href="https://tryhackme.com/">
+    <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
+  </a>
+  <a href="https://www.hackthebox.com/">
+    <img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box" />
+  </a>
+  <a href="https://portswigger.net/web-security">
+    <img src="https://img.shields.io/badge/PortSwigger%20Academy-FF6633?style=for-the-badge&logo=portswigger&logoColor=white" alt="PortSwigger Web Security Academy" />
+  </a>
+</p>
+
+*My toolkit and technical depth are continuously evolving through hands-on practice.*
+
+---
+
+## Learning & Practice
+
+| Platform | Focus |
+|---|---|
+| [PortSwigger Web Security Academy](https://portswigger.net/web-security) | Web vulnerabilities and exploitation labs |
+| [TryHackMe](https://tryhackme.com/) | Guided security learning and practical exercises |
+| [Hack The Box](https://www.hackthebox.com/) | Hands-on machines and CTF challenges |
+| [HackerOne](https://www.hackerone.com/) | Bug bounty programs and vulnerability disclosure |
+| [OWASP](https://owasp.org/) | Web application security standards and resources |
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=M-Abdullah-lab&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-Abdullah-lab&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Most used programming languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=M-Abdullah-lab&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## Let's Connect
+
+I'm interested in connecting with fellow security researchers, bug bounty hunters, CTF players, and developers who enjoy learning through practical work.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammad-abdullah-lab/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mabdullah.sec@protonmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/M-Abdullah-lab">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Learn consistently. Test methodically. Research responsibly.</i>
+  <br /><br />
+  <a href="https://github.com/M-Abdullah-lab">M-Abdullah-lab</a>
+</p>
